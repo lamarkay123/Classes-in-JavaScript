@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Classes in JS</title>
+</head>
+
+<body>
+    <h1>Classes in JS</h1>
+    <p id="student1"></p>
+    <p id="student2"></p>
+    <script>
+        //creating a class
+        class Student {
+            //constructor-assign variables to the class
+            constructor(name, yob) {
+                this.name = name;
+                this.yob = yob;
+            }
+            //create a method-use to calculate the age of the student
+            age() {
+                let date = new Date();//display today's date
+                return date.getFullYear() - this.yob;
+            }
+        }
+        //displaying the student information
+        student1 = new Student("Mia", 2010);
+        document.getElementById("student1").innerHTML = "Name:" + student1.name + "<br>" + "Year Of Birth:" + student1.yob + "<br>" + "Age:" + student1.age();
+        //second student
+        student2 = new Student("James", 2009);
+        document.getElementById("student2").innerHTML = "Name:" + student2.name + "<br>" + "Year Of Birth:" + student2.yob + "<br>" + "Age:" + student2.age();
+    </script>
+</body>
+
+</html>
